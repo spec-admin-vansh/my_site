@@ -1,0 +1,14 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python.languageServer": "Pylance",
+    "window.zoomLevel": 0,
+    "python-envs.pythonProjects": [],
+    "files.associations": {
+        "**/*.html": "html",
+        "**/templates/**/*.html": "django-html",
+        "**/templates/**/*": "django-txt",
+        "**/requirements{/**,*}.{txt,in}": "pip-requirements"
+    },
+    "emmet.includeLanguages": { "django-html": "html" }
+
+}
