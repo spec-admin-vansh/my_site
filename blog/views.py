@@ -11,5 +11,5 @@ def posts(request):
     return render(request, "blog/all-posts.html")
 
 
-def posts_detail(request):
-    pass
+def posts_detail(request, slug):
+    return render(request, "blog/post-detail.html")
